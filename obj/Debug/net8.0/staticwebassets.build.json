@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "OpFqs84aMS8pQ9uvixWqPv2Ck8y9JzgcgO6XhV9EjH8=",
+  "Source": "SensorMonitorAPI",
+  "BasePath": "_content/SensorMonitorAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
